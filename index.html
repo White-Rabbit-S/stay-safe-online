@@ -1,0 +1,392 @@
+<!--
+    Stay Safe Online - Home Page (index.html)
+    
+    Project Information:
+    - Purpose: Welcome page for cyberbullying awareness and support website
+    - Created by: Sandaru A. B. N
+    - Student ID: 10677567
+    - Date: October 2025
+    
+    Page Purpose:
+    This is the main landing page that welcomes visitors and provides:
+    - Overview of website purpose
+    - Quick access to help resources
+    - Statistics about cyberbullying
+    - Navigation to other pages
+    
+    Design Focus:
+    - Welcoming and non-judgmental tone
+    - Immediate access to help resources
+    - Clear, easy navigation
+    - User-friendly for victims seeking support
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8">
+    
+    <!-- Viewport meta tag for responsive design - essential for mobile devices -->
+    <!-- width=device-width: uses device's screen width -->
+    <!-- initial-scale=1.0: sets initial zoom level to 100% -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Page title appears in browser tab and search results -->
+    <title>Home - Stay Safe Online | Cyberbullying Support & Awareness</title>
+    
+    <!-- Meta description for SEO and social sharing -->
+    <meta name="description" content="Support and resources for cyberbullying victims. You are not alone. Get help, learn about online safety, and find support in a safe space.">
+    
+    <!-- Link to external stylesheet -->
+    <!-- This single CSS file styles all pages on the website -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========================================
+         HEADER SECTION - Navigation
+         ========================================
+         Purpose: Consistent header across all pages
+         Contains: Site branding and main navigation menu
+         Design: Sticky header stays visible while scrolling
+    -->
+    <header>
+        <div class="header-content">
+            <!-- Site Logo and Title - Clickable to return to home page -->
+            <!-- Emoji 🛡️ represents protection and safety -->
+            <div class="logo">
+                <a href="index.html">
+                    <h1>🛡️ Stay Safe Online</h1>
+                    <p>Cyberbullying Support & Awareness</p>
+                </a>
+            </div>
+            
+            <!-- Main Navigation Menu -->
+            <!-- Links to all 5 pages of the website -->
+            <!-- "active" class highlights current page -->
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="learn.html">Learn</a></li>
+                    <li><a href="help.html">Get Help</a></li>
+                    <li><a href="safety.html">Stay Safe</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HERO SECTION - Welcome Message
+         ========================================
+         Purpose: First thing visitors see
+         Design: Large, welcoming message with immediate help access
+         Emotional tone: Supportive, non-judgmental, encouraging
+    -->
+    <section class="hero">
+        <div class="hero-content">
+            <!-- Main Headline - Supportive message -->
+            <h2>You Are Not Alone. We're Here to Help.</h2>
+            
+            <!-- Supporting text explains website purpose -->
+            <p>Together, we can create a safer, more respectful online community. Get support, learn about cyberbullying, and discover how to protect yourself and others online.</p>
+            
+            <!-- Primary Call-to-Action - Direct link to help page -->
+            <!-- Orange color (in CSS) signals importance and urgency -->
+            <a href="help.html" class="cta-button">🆘 Get Help Now</a>
+            
+            <!-- Image for hero section -->
+            <!-- Supportive, diverse group of people -->
+            <div class="hero-image">
+                <img src="Img/Supportive%20community%20illustration%20-%20diverse%20people%20supporting%20each%20other.png" alt="Supportive community illustration - diverse people supporting each other" style="width: 100%; max-width: 700px; height: auto; border-radius: 10px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         STATISTICS SECTION
+         ========================================
+         Purpose: Show scope of cyberbullying problem
+         Design: Three impactful statistics in colored cards
+         Learning: Real statistics help visitors understand they're not alone
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>The Reality of Cyberbullying</h2>
+            <p>Understanding the scope helps us work together for change</p>
+        </div>
+        
+        <!-- Statistics Grid - automatically responsive via CSS Grid -->
+        <div class="stats-grid">
+            <!-- Statistic 1: Prevalence among young people -->
+            <div class="stat-card">
+                <div class="stat-number">1 in 3</div>
+                <div class="stat-label">Young people have experienced cyberbullying</div>
+            </div>
+            
+            <!-- Statistic 2: Witnessing online harassment -->
+            <div class="stat-card">
+                <div class="stat-number">87%</div>
+                <div class="stat-label">Have witnessed online harassment or bullying</div>
+            </div>
+            
+            <!-- Statistic 3: Availability of support -->
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support and help are always available</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         WHAT WE OFFER SECTION
+         ========================================
+         Purpose: Overview of website resources
+         Design: Card grid showing main features
+         Navigation: Each card links to relevant page
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>How We Can Help</h2>
+            <p>Explore our resources designed to support and empower you</p>
+        </div>
+        
+        <!-- Card Grid - responsive layout via CSS Grid -->
+        <div class="card-grid">
+            <!-- Card 1: Learn About Cyberbullying -->
+            <div class="card">
+                <!-- Emoji icon for visual recognition -->
+                <div class="card-icon">📚</div>
+                
+                <!-- Image: Education and learning -->
+                <div>
+                    <img src="Img/Education%20and%20learning%20illustration.png" alt="Education and learning illustration" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 1.5rem;">
+                </div>
+                
+                <h3>Learn About Cyberbullying</h3>
+                <p>Understand what cyberbullying is, its effects, and your legal rights. Knowledge is the first step to protection and recovery.</p>
+                <p><a href="learn.html" class="cta-button">Learn More →</a></p>
+            </div>
+            
+            <!-- Card 2: Get Immediate Help -->
+            <div class="card">
+                <div class="card-icon">🆘</div>
+                
+                <!-- Image: Helping hands -->
+                <div>
+                    <img src="Img/Helping%20hands%20or%20support%20symbol.jpeg" alt="Helping hands or support symbol" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 1.5rem;">
+                </div>
+                
+                <h3>Get Immediate Help</h3>
+                <p>Access emergency contacts, report incidents anonymously, and find local support services. Help is always available.</p>
+                <p><a href="help.html" class="cta-button">Get Help →</a></p>
+            </div>
+            
+            <!-- Card 3: Safety Tips -->
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                
+                <!-- Image: Digital safety shield -->
+                <div>
+                    <img src="Img/Digital%20safety%20shield%20illustration.png" alt="Digital safety shield illustration" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 1.5rem;">
+                </div>
+                
+                <h3>Stay Safe Online</h3>
+                <p>Practical tips and strategies to protect yourself and others online. Learn how to create a safer digital environment.</p>
+                <p><a href="safety.html" class="cta-button">Safety Tips →</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         RECOGNITION SECTION
+         ========================================
+         Purpose: Help people recognize signs of cyberbullying
+         Design: Highlighted banner with important information
+         Target: Parents, friends, educators, and victims themselves
+    -->
+    <section class="container">
+        <div class="info-banner">
+            <h3>🔍 Recognizing the Signs</h3>
+            <p>Changes in mood, withdrawal from activities, reluctance to use devices, unexplained emotional distress, changes in eating or sleeping patterns, or declining academic performance may indicate someone is experiencing cyberbullying. If you notice these signs in yourself or someone you care about, please reach out for support.</p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         QUICK HELP SECTION
+         ========================================
+         Purpose: Immediate access to help resources
+         Design: Prominent section with emergency contacts
+         Reasoning: Some visitors need help immediately
+    -->
+    <section class="emergency-section">
+        <h2>🆘 Need Help Right Now?</h2>
+        <p>If you're in immediate danger or need support, reach out now</p>
+        
+        <!-- Emergency Contacts Grid -->
+        <div class="emergency-contacts">
+            <!-- Contact 1: Crisis Helpline -->
+            <div class="contact-card">
+                <h3>📞 Crisis Helpline</h3>
+                <p class="phone-number">1-800-273-8255</p>
+                <p>24/7 confidential support<br>Available anytime, day or night</p>
+            </div>
+            
+            <!-- Contact 2: Cyberbullying Tip Line -->
+            <div class="contact-card">
+                <h3>💬 Cyber Tip Line</h3>
+                <p class="phone-number">1-800-843-5678</p>
+                <p>Report cyberbullying incidents<br>Anonymous and confidential</p>
+            </div>
+            
+            <!-- Contact 3: Emergency Services -->
+            <div class="contact-card">
+                <h3>👮 Emergency Services</h3>
+                <p class="phone-number">911</p>
+                <p>For immediate physical danger<br>Police, fire, medical emergency</p>
+            </div>
+        </div>
+        
+        <!-- Additional help link -->
+        <p style="margin-top: 2rem; font-size: 1.1rem;">
+            <a href="help.html" style="color: white; text-decoration: underline;">View all support resources →</a>
+        </p>
+    </section>
+
+    <!-- ========================================
+         COMMITMENT SECTION
+         ========================================
+         Purpose: Build trust and show website's mission
+         Design: Simple, clear statement of purpose
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>Our Commitment to You</h2>
+        </div>
+        
+        <div class="card-grid">
+            <!-- Commitment 1: Safe Space -->
+            <div class="card">
+                <div class="card-icon">💙</div>
+                <h3>Safe & Supportive</h3>
+                <p>This is a judgment-free zone. We believe you, we support you, and we're here to help you navigate this difficult experience.</p>
+            </div>
+            
+            <!-- Commitment 2: Confidential -->
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Confidential</h3>
+                <p>Your privacy matters. Report incidents anonymously and access resources without sharing personal information.</p>
+            </div>
+            
+            <!-- Commitment 3: Evidence-Based -->
+            <div class="card">
+                <div class="card-icon">✅</div>
+                <h3>Evidence-Based</h3>
+                <p>All information is based on research and aligned with the Online Safety Act to provide you with reliable, actionable support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER SECTION
+         ========================================
+         Purpose: Additional navigation and information
+         Consistent across all pages
+         Contains: Quick links, emergency contacts, about info
+    -->
+    <footer>
+        <div class="footer-content">
+            <!-- Footer Column 1: About Information -->
+            <div class="footer-section">
+                <h3>About This Site</h3>
+                <p>Stay Safe Online is dedicated to raising awareness about cyberbullying and promoting online safety in accordance with the Online Safety Act.</p>
+                <p style="margin-top: 1.5rem; font-size: 0.95rem;">
+                    <strong>Project by:</strong> Sandaru A. B. N<br>
+                    <strong>Student ID:</strong> 10677567<br>
+                    <strong>Date:</strong> October 2025
+                </p>
+            </div>
+            
+            <!-- Footer Column 2: Quick Navigation Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learn.html">Learn About Cyberbullying</a></li>
+                    <li><a href="help.html">Get Help</a></li>
+                    <li><a href="safety.html">Stay Safe Online</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 3: Emergency Contact Information -->
+            <!-- Duplicates critical info for easy access -->
+            <div class="footer-section">
+                <h3>Emergency Contacts</h3>
+                <ul>
+                    <li>📞 Crisis Helpline: 1-800-273-8255</li>
+                    <li>💬 Cyber Tip Line: 1-800-843-5678</li>
+                    <li>👮 Emergency: 911</li>
+                    <li>📧 Email: support@staysafeonline.org</li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 4: Additional Information -->
+            <div class="footer-section">
+                <h3>Important Info</h3>
+                <p>All resources are free and confidential. You can access support 24/7.</p>
+                <p style="margin-top: 1rem;">Remember: Cyberbullying is never your fault. You deserve support and respect.</p>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom: Copyright and Legal -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Stay Safe Online. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+                This website is an educational awareness initiative about cyberbullying and online safety.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<!--
+    ========================================
+    PAGE STRUCTURE SUMMARY
+    ========================================
+    
+    This page contains:
+    1. Header with navigation (links to all 5 pages)
+    2. Hero section with welcome message and CTA
+    3. Statistics showing cyberbullying scope
+    4. Overview cards linking to main site sections
+    5. Recognition section for identifying cyberbullying
+    6. Emergency help section with immediate contacts
+    7. Commitment section building trust
+    8. Footer with links and contact information
+    
+    HTML Elements Used:
+    - Semantic elements (header, nav, section, footer)
+    - Headings (h1, h2, h3) for proper hierarchy
+    - Links (<a>) for navigation between pages
+    - Divs for layout and grouping
+    - Paragraphs for text content
+    - Lists (ul, li) for navigation and contacts
+    
+    Accessibility Features:
+    - Semantic HTML structure
+    - Clear heading hierarchy
+    - Descriptive link text
+    - Alt text placeholders for images
+    - High contrast colors (defined in CSS)
+    - Large, readable text
+    
+    User Experience Considerations:
+    - Immediate access to help (hero CTA and emergency section)
+    - Clear, simple navigation
+    - Supportive, non-judgmental language
+    - Multiple paths to get help
+    - Easy to scan layout with cards and sections
+    - Mobile-friendly responsive design (via CSS)
+-->

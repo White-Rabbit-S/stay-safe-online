@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Safe Online - Cyberbullying & Online Safety Awareness</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        /* Header and Navigation */
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .logo p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: rgba(255,255,255,0.1);
+            color: #ff6b35;
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: #ff6b35;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.4);
+        }
+
+        .cta-button:hover {
+            background-color: #ff8555;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,107,53,0.6);
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 20px;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background-color: white;
+            padding: 3rem 20px;
+            margin-bottom: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Section Styles */
+        section {
+            margin-bottom: 3rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        /* Card Grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .card ul {
+            margin-left: 1.5rem;
+            color: #666;
+        }
+
+        .card ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Emergency Section */
+        .emergency-section {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 3rem 20px;
+            margin: 3rem 0;
+            border-radius: 10px;
+        }
+
+        .emergency-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .emergency-section h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .emergency-contacts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            background-color: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .contact-card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .phone-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+
+        /* Form Styles */
+        .report-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 2rem auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            background-color: #3498db;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        /* Safety Tips */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tip-card {
+            background: white;
+            padding: 1.5rem;
+            border-left: 4px solid #3498db;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .tip-card h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .tip-card p {
+            color: #666;
+        }
+
+        /* Resources Section */
+        .resource-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .resource-link {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: #2c3e50;
+            transition: all 0.3s;
+            display: block;
+        }
+
+        .resource-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+        }
+
+        .resource-link h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 3rem 20px 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #ff6b35;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #ff6b35;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #bdc3c7;
+        }
+
+        /* Banner */
+        .info-banner {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .info-banner h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: #2c3e50;
+                padding: 1rem;
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            nav a {
+                display: block;
+                padding: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .card-grid,
+            .stats-grid,
+            .emergency-contacts {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+
+            .container {
+                padding: 2rem 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🛡️ Stay Safe Online</h1>
+                <p>Cyberbullying & Online Safety Awareness</p>
+            </div>
+            <button class="mobile-menu-toggle" onclick="toggleMenu()">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#learn">Learn</a></li>
+                    <li><a href="#get-help">Get Help</a></li>
+                    <li><a href="#stay-safe">Stay Safe</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>You Are Not Alone. We're Here to Help.</h2>
+            <p>Together, we can create a safer, more respectful online community. Learn about cyberbullying, get support, and discover how to protect yourself online.</p>
+            <a href="#get-help" class="cta-button">🆘 Get Help Now</a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">1 in 3</div>
+                <div class="stat-label">Teens Experience Cyberbullying</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">87%</div>
+                <div class="stat-label">Have Witnessed Online Harassment</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support Available</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Learn Section -->
+    <section id="learn">
+        <div class="container">
+            <div class="section-header">
+                <h2>📚 Learn About Cyberbullying</h2>
+                <p>Understanding is the first step to prevention</p>
+            </div>
+
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>What is Cyberbullying?</h3>
+                    <p>Cyberbullying is the use of digital technology to harass, threaten, embarrass, or target another person. It includes:</p>
+                    <ul>
+                        <li>Sending threatening messages</li>
+                        <li>Spreading rumors online</li>
+                        <li>Posting embarrassing photos/videos</li>
+                        <li>Creating fake profiles</li>
+                        <li>Exclusion from online groups</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">💔</div>
+                    <h3>Effects of Cyberbullying</h3>
+                    <p>Cyberbullying can have serious consequences:</p>
+                    <ul>
+                        <li>Anxiety and depression</li>
+                        <li>Low self-esteem</li>
+                        <li>Academic problems</li>
+                        <li>Social isolation</li>
+                        <li>Physical health issues</li>
+                        <li>Long-term psychological trauma</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>Legal Protection</h3>
+                    <p>The <strong>Online Safety Act</strong> provides legal safeguards:</p>
+                    <ul>
+                        <li>Right to report online harassment</li>
+                        <li>Platform accountability</li>
+                        <li>Legal consequences for perpetrators</li>
+                        <li>Protection for victims</li>
+                        <li>Removal of harmful content</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-banner">
+                <h3>🔍 Recognize the Signs</h3>
+                <p>Changes in mood, withdrawal from activities, reluctance to use devices, or unexplained emotional distress may indicate someone is experiencing cyberbullying.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Help Section -->
+    <div class="emergency-section" id="get-help">
+        <div class="emergency-content">
+            <h2>🆘 Get Immediate Help</h2>
+            <p>If you or someone you know is in danger, please reach out immediately</p>
+            
+            <div class="emergency-contacts">
+                <div class="contact-card">
+                    <h3>📞 Crisis Helpline</h3>
+                    <div class="phone-number">1-800-273-8255</div>
+                    <p>24/7 Confidential Support</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>💬 Cyber Tip Line</h3>
+                    <div class="phone-number">1-800-843-5678</div>
+                    <p>Report Cyberbullying</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>👮 Emergency Services</h3>
+                    <div class="phone-number">911</div>
+                    <p>Immediate Danger</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Report Form Section -->
+    <div class="container">
+        <div class="section-header">
+            <h2>📝 Anonymous Report Form</h2>
+            <p>Your privacy is protected. Report incidents safely and confidentially.</p>
+        </div>
+
+        <form class="report-form" id="reportForm">
+            <div class="form-group">
+                <label for="incidentType">Type of Incident</label>
+                <select id="incidentType" required>
+                    <option value="">Select incident type...</option>
+                    <option value="harassment">Online Harassment</option>
+                    <option value="threats">Threatening Messages</option>
+                    <option value="impersonation">Impersonation</option>
+                    <option value="sharing">Sharing Private Info</option>
+                    <option value="exclusion">Social Exclusion</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="platform">Platform/App</label>
+                <input type="text" id="platform" placeholder="e.g., Instagram, TikTok, Snapchat">
+            </div>
+
+            <div class="form-group">
+                <label for="description">Description of Incident</label>
+                <textarea id="description" placeholder="Please describe what happened..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="contactEmail">Contact Email (Optional)</label>
+                <input type="email" id="contactEmail" placeholder="Leave blank to remain completely anonymous">
+            </div>
+
+            <button type="submit" class="submit-button">Submit Report</button>
+            <p style="text-align: center; margin-top: 1rem; color: #666; font-size: 0.9rem;">
+                🔒 All reports are handled confidentially and securely
+            </p>
+        </form>
+    </div>
+
+    <!-- Stay Safe Section -->
+    <section id="stay-safe">
+        <div class="container">
+            <div class="section-header">
+                <h2>🛡️ Stay Safe Online</h2>
+                <p>Practical tips to protect yourself and others</p>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h4>🔐 Protect Your Privacy</h4>
+                    <p>Use strong passwords, enable two-factor authentication, and be cautious about sharing personal information online.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>🤔 Think Before You Post</h4>
+                    <p>Once something is online, it can be difficult to remove. Consider how your posts might affect others.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>🚫 Block and Report</h4>
+                    <p>Don't engage with bullies. Use platform tools to block users and report abusive behavior.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>💾 Save Evidence</h4>
+                    <p>Take screenshots of harmful messages or posts. This evidence can be important for reporting.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>👥 Talk to Someone</h4>
+                    <p>Reach out to a trusted adult, counselor, or friend. You don't have to face this alone.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>🌟 Be an Upstander</h4>
+                    <p>If you witness cyberbullying, speak up. Support the victim and report the behavior.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>⚙️ Review Privacy Settings</h4>
+                    <p>Regularly check and update your privacy settings on all social media platforms.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h4>📱 Take Digital Breaks</h4>
+                    <p>Limit screen time and take regular breaks from social media to protect your mental health.</p>
+                </div>
+            </div>
+
+            <div class="info-banner" style="margin-top: 3rem;">
+                <h3>For Parents & Educators</h3>
+                <p>Start conversations early, create open communication channels, monitor online activity appropriately, and educate about responsible digital citizenship.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2>📚 Additional Resources</h2>
+                <p>Helpful links and materials for further support</p>
+            </div>
+
+            <div class="resource-links">
+                <a href="#" class="resource-link">
+                    <h4>🌐 StopBullying.gov</h4>
+                    <p>Comprehensive government resource</p>
+                </a>
+
+                <a href="#" class="resource-link">
+                    <h4>😊 Cybersmile Foundation</h4>
+                    <p>Support and education for digital wellbeing</p>
+                </a>
+
+                <a href="#" class="resource-link">
+                    <h4>🛡️ eSafety Commissioner</h4>
+                    <p>Report harmful online content</p>
+                </a>
+
+                <a href="#" class="resource-link">
+                    <h4>📖 Online Safety Act Guide</h4>
+                    <p>Understand your legal rights</p>
+                </a>
+
+                <a href="#" class="resource-link">
+                    <h4>🎓 Educational Materials</h4>
+                    <p>Downloads, infographics, and guides</p>
+                </a>
+
+                <a href="#" class="resource-link">
+                    <h4>🎥 Video Resources</h4>
+                    <p>Educational videos and testimonials</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About This Site</h3>
+                <p>Stay Safe Online is dedicated to raising awareness about cyberbullying and promoting online safety in accordance with the Online Safety Act.</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem;">
+                    <strong>Project by:</strong> Sandaru A. B. N<br>
+                    <strong>ID:</strong> 10677567
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#learn">Learn</a></li>
+                    <li><a href="#get-help">Get Help</a></li>
+                    <li><a href="#stay-safe">Stay Safe</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Emergency Contacts</h3>
+                <ul>
+                    <li>📞 Crisis Helpline: 1-800-273-8255</li>
+                    <li>💬 Cyber Tip Line: 1-800-843-5678</li>
+                    <li>👮 Emergency: 911</li>
+                    <li>📧 support@staysafeonline.org</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Stay Connected</h3>
+                <p>Follow us for updates, tips, and support</p>
+                <p style="margin-top: 1rem; font-size: 1.5rem;">
+                    📱 💬 🌐 📧
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Stay Safe Online. All rights reserved. | Awareness Project for Online Safety</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+                This website is part of a cyberbullying awareness initiative aligned with the Online Safety Act.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('active');
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mainNav').classList.remove('active');
+                }
+            });
+        });
+
+        // Form Submission
+        document.getElementById('reportForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show confirmation message
+            alert('Thank you for your report. Your information has been received and will be reviewed by our team. If you provided contact information, we will reach out within 24-48 hours.\n\nYour safety and privacy are our top priorities.');
+            
+            // Reset form
+            this.reset();
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.6s ease-out';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.card, .stat-card, .tip-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,524 @@
+<!--
+    Stay Safe Online - Get Help Page (help.html)
+    
+    Project Information:
+    - Purpose: Emergency support and reporting page
+    - Created by: Sandaru A. B. N
+    - Student ID: 10677567
+    - Date: October 2025
+    
+    Page Purpose:
+    This critical page provides:
+    - Immediate emergency contact information
+    - Anonymous reporting form
+    - Support service listings
+    - Crisis resources
+    - Guidance on what to do if experiencing cyberbullying
+    
+    Design Focus:
+    - Immediate access to help
+    - Clear, calming design
+    - Privacy and anonymity emphasis
+    - Multiple contact options
+    - User-friendly for people in distress
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Help - Stay Safe Online | Emergency Support & Reporting</title>
+    <meta name="description" content="Get immediate help for cyberbullying. Emergency contacts, anonymous reporting, and support services available 24/7. You are not alone.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========================================
+         HEADER
+         ========================================
+    -->
+    <header>
+        <div class="header-content">
+            <!-- Site Logo and Title - Clickable to return to home page -->
+            <div class="logo">
+                <a href="index.html">
+                    <h1>🛡️ Stay Safe Online</h1>
+                    <p>Cyberbullying Support & Awareness</p>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learn.html">Learn</a></li>
+                    <li><a href="help.html" class="active">Get Help</a></li>
+                    <li><a href="safety.html">Stay Safe</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HERO SECTION
+         ========================================
+         Purpose: Reassuring message for people seeking help
+    -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>🆘 Get Help Now</h2>
+            <p>You've taken an important step by reaching out. Help is available 24/7, and you don't have to face this alone. All services listed here are free, confidential, and designed to support you.</p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         EMERGENCY CONTACTS SECTION
+         ========================================
+         Purpose: Immediate access to crisis support
+         Design: Prominent, easy-to-find phone numbers
+    -->
+    <section class="emergency-section">
+        <h2>🆘 Emergency Contacts - Available Now</h2>
+        <p>If you need immediate help, please reach out right away</p>
+        
+        <div class="emergency-contacts">
+            <!-- Contact 1: Crisis Helpline -->
+            <div class="contact-card">
+                <h3>📞 Crisis Helpline</h3>
+                <p class="phone-number">1-800-273-8255</p>
+                <p><strong>When to call:</strong> Feeling overwhelmed, anxious, or need someone to talk to</p>
+                <p><strong>Available:</strong> 24 hours, 7 days a week</p>
+                <p><strong>Service:</strong> Confidential emotional support and crisis intervention</p>
+            </div>
+            
+            <!-- Contact 2: Cyberbullying Hotline -->
+            <div class="contact-card">
+                <h3>💬 Cyber Tip Line</h3>
+                <p class="phone-number">1-800-843-5678</p>
+                <p><strong>When to call:</strong> To report cyberbullying incidents</p>
+                <p><strong>Available:</strong> 24/7</p>
+                <p><strong>Service:</strong> Report cyberbullying, get advice, referrals to local resources</p>
+            </div>
+            
+            <!-- Contact 3: Emergency Services -->
+            <div class="contact-card">
+                <h3>👮 Emergency Services</h3>
+                <p class="phone-number">911</p>
+                <p><strong>When to call:</strong> Immediate physical danger or threat</p>
+                <p><strong>Available:</strong> 24/7</p>
+                <p><strong>Service:</strong> Police, fire, medical emergency response</p>
+            </div>
+        </div>
+        
+        <!-- Additional contact methods -->
+        <div style="margin-top: 3rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+            <h3 style="margin-bottom: 1rem;">Other Ways to Get Help</h3>
+            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">📧 Email: support@staysafeonline.org</p>
+            <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">💬 Text "SUPPORT" to 741741 for crisis text line</p>
+            <p style="font-size: 1.1rem;">🌐 Online chat available on partner websites (see Resources page)</p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         ANONYMOUS REPORTING SECTION
+         ========================================
+         Purpose: Safe, anonymous way to report incidents
+         Design: Clear form with privacy emphasis
+         Note: In production, this would submit to a database
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>📝 Anonymous Report Form</h2>
+            <p>Report cyberbullying incidents safely and confidentially</p>
+        </div>
+        
+        <!-- Privacy reassurance -->
+        <div class="info-banner" style="margin-bottom: 3rem;">
+            <h3>🔒 Your Privacy is Protected</h3>
+            <p>This form is completely confidential. You can choose to remain anonymous or provide contact information if you'd like follow-up support. All information is handled securely and will only be used to help address cyberbullying.</p>
+        </div>
+        
+        <!-- Report Form -->
+        <!-- Note: Since no JavaScript allowed, form uses standard HTML form element -->
+        <!-- In production, would have action attribute pointing to server endpoint -->
+        <form class="form-container" method="post" action="#">
+            <!-- Form Group 1: Type of Incident -->
+            <div class="form-group">
+                <label for="incidentType">Type of Incident *</label>
+                <!-- Select dropdown provides common incident types -->
+                <select id="incidentType" name="incidentType" required>
+                    <option value="">Please select...</option>
+                    <option value="harassment">Harassment or repeated mean messages</option>
+                    <option value="threats">Threats of violence or harm</option>
+                    <option value="impersonation">Someone pretending to be me</option>
+                    <option value="doxing">Sharing my private information</option>
+                    <option value="images">Sharing embarrassing photos/videos</option>
+                    <option value="exclusion">Being excluded or isolated online</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <!-- Form Group 2: Platform Where It Occurred -->
+            <div class="form-group">
+                <label for="platform">Platform or App</label>
+                <input 
+                    type="text" 
+                    id="platform" 
+                    name="platform" 
+                    placeholder="e.g., Instagram, TikTok, Snapchat, gaming platform, school website">
+            </div>
+            
+            <!-- Form Group 3: When It Happened -->
+            <div class="form-group">
+                <label for="whenHappened">When did this happen?</label>
+                <select id="whenHappened" name="whenHappened">
+                    <option value="">Please select...</option>
+                    <option value="today">Today</option>
+                    <option value="yesterday">Yesterday</option>
+                    <option value="this-week">This week</option>
+                    <option value="this-month">This month</option>
+                    <option value="longer">Longer than a month ago</option>
+                    <option value="ongoing">Ongoing situation</option>
+                </select>
+            </div>
+            
+            <!-- Form Group 4: Description -->
+            <div class="form-group">
+                <label for="description">What happened? *</label>
+                <!-- Textarea for detailed description -->
+                <textarea 
+                    id="description" 
+                    name="description" 
+                    required
+                    placeholder="Please describe what happened. Include as much detail as you feel comfortable sharing. This helps us understand the situation and provide appropriate support."></textarea>
+                <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">
+                    You can include: what was said/posted, who was involved, how it made you feel, if you've saved evidence (screenshots), etc.
+                </p>
+            </div>
+            
+            <!-- Form Group 5: Evidence -->
+            <div class="form-group">
+                <label for="evidence">Do you have evidence (screenshots, messages)?</label>
+                <select id="evidence" name="evidence">
+                    <option value="">Please select...</option>
+                    <option value="yes">Yes, I have saved evidence</option>
+                    <option value="no">No, I don't have evidence</option>
+                    <option value="unsure">I'm not sure how to save evidence</option>
+                </select>
+                <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">
+                    Tip: Screenshots can be important evidence. See our <a href="safety.html">Safety Tips</a> page for instructions on saving evidence.
+                </p>
+            </div>
+            
+            <!-- Form Group 6: Previously Reported -->
+            <div class="form-group">
+                <label for="previouslyReported">Have you reported this to anyone else?</label>
+                <select id="previouslyReported" name="previouslyReported">
+                    <option value="">Please select...</option>
+                    <option value="no">No, this is my first report</option>
+                    <option value="platform">Yes, to the platform/website</option>
+                    <option value="school">Yes, to my school</option>
+                    <option value="police">Yes, to police</option>
+                    <option value="parent">Yes, to a parent/guardian</option>
+                    <option value="multiple">Yes, to multiple places</option>
+                </select>
+            </div>
+            
+            <!-- Form Group 7: Age (Optional) -->
+            <div class="form-group">
+                <label for="ageRange">Your age range (optional)</label>
+                <select id="ageRange" name="ageRange">
+                    <option value="">Prefer not to say</option>
+                    <option value="under-13">Under 13</option>
+                    <option value="13-17">13-17</option>
+                    <option value="18-24">18-24</option>
+                    <option value="25-34">25-34</option>
+                    <option value="35-plus">35 and over</option>
+                </select>
+            </div>
+            
+            <!-- Form Group 8: Contact Information (Optional) -->
+            <div class="form-group">
+                <label for="contactEmail">Your email (optional - only if you want us to contact you)</label>
+                <input 
+                    type="email" 
+                    id="contactEmail" 
+                    name="contactEmail" 
+                    placeholder="Leave blank to remain completely anonymous">
+                <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">
+                    Providing an email is completely optional. If you include it, we may reach out to offer additional support or resources.
+                </p>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="submit-button">Submit Report</button>
+            
+            <!-- Privacy note -->
+            <p style="text-align: center; margin-top: 1.5rem; color: #666; font-size: 0.95rem;">
+                🔒 All reports are handled confidentially. If you provided contact information, we will typically respond within 24-48 hours. If you're in immediate danger, please call 911.
+            </p>
+        </form>
+    </section>
+
+    <!-- ========================================
+         WHAT HAPPENS NEXT SECTION
+         ========================================
+         Purpose: Explain the reporting process
+         Design: Clear, step-by-step explanation
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>What Happens After You Report?</h2>
+            <p>Understanding the process can help you feel more in control</p>
+        </div>
+        
+        <div class="card-grid">
+            <!-- Step 1 -->
+            <div class="card">
+                <div class="card-icon">1️⃣</div>
+                <h3>Report is Received</h3>
+                <p>Your report is securely received and reviewed by trained professionals who understand cyberbullying.</p>
+            </div>
+            
+            <!-- Step 2 -->
+            <div class="card">
+                <div class="card-icon">2️⃣</div>
+                <h3>Assessment</h3>
+                <p>The situation is assessed to determine the best course of action and what support might be helpful.</p>
+            </div>
+            
+            <!-- Step 3 -->
+            <div class="card">
+                <div class="card-icon">3️⃣</div>
+                <h3>Action Taken</h3>
+                <p>Appropriate steps are taken, which may include contacting platforms, connecting you with resources, or involving authorities if necessary.</p>
+            </div>
+            
+            <!-- Step 4 -->
+            <div class="card">
+                <div class="card-icon">4️⃣</div>
+                <h3>Follow-up</h3>
+                <p>If you provided contact information, you'll receive follow-up support and resources within 24-48 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         IMMEDIATE STEPS SECTION
+         ========================================
+         Purpose: Actionable advice for right now
+         Design: Clear, numbered steps
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>If You're Being Cyberbullied Right Now</h2>
+            <p>Immediate steps you can take to protect yourself</p>
+        </div>
+        
+        <div class="tips-grid">
+            <!-- Immediate Step 1 -->
+            <div class="tip-card">
+                <h4>1. Don't Respond</h4>
+                <p>As hard as it may be, try not to respond to the bully. Responding often escalates the situation and gives them the reaction they want.</p>
+            </div>
+            
+            <!-- Immediate Step 2 -->
+            <div class="tip-card">
+                <h4>2. Save Evidence</h4>
+                <p>Take screenshots of messages, posts, or comments. Include dates and times if possible. This evidence is important for reporting.</p>
+            </div>
+            
+            <!-- Immediate Step 3 -->
+            <div class="tip-card">
+                <h4>3. Block the Bully</h4>
+                <p>Use platform tools to block the person harassing you. This prevents them from contacting you directly.</p>
+            </div>
+            
+            <!-- Immediate Step 4 -->
+            <div class="tip-card">
+                <h4>4. Report to Platform</h4>
+                <p>Report the behavior to the social media platform or website where it occurred. Most have specific reporting tools.</p>
+            </div>
+            
+            <!-- Immediate Step 5 -->
+            <div class="tip-card">
+                <h4>5. Tell Someone</h4>
+                <p>Reach out to a trusted adult, friend, counselor, or family member. You shouldn't have to deal with this alone.</p>
+            </div>
+            
+            <!-- Immediate Step 6 -->
+            <div class="tip-card">
+                <h4>6. Take a Break</h4>
+                <p>It's okay to step away from social media or the internet for a while. Your wellbeing comes first.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SUPPORT SERVICES SECTION
+         ========================================
+         Purpose: List of available support services
+         Design: Organized by type of support
+    -->
+    <section class="container">
+        <div class="section-header">
+            <h2>Support Services Available</h2>
+            <p>Different types of support for different needs</p>
+        </div>
+        
+        <!-- Image: Network of support -->
+        <div style="max-width: 600px; margin: 0 auto 3rem;">
+            <img src="Img/Network%20of%20support%20-%20people%20helping%20each%20other%20illustration.png" alt="Network of support - people helping each other illustration" style="width: 100%; height: auto; border-radius: 10px;">
+        </div>
+        
+        <div class="card-grid">
+            <!-- Service 1: Counseling -->
+            <div class="card">
+                <div class="card-icon">💙</div>
+                <h3>Mental Health Support</h3>
+                <p>Professional counseling and therapy services specializing in cyberbullying trauma, anxiety, and depression.</p>
+                <ul>
+                    <li>Individual counseling</li>
+                    <li>Group support sessions</li>
+                    <li>Family therapy</li>
+                    <li>Crisis intervention</li>
+                </ul>
+            </div>
+            
+            <!-- Service 2: Legal -->
+            <div class="card">
+                <div class="card-icon">⚖️</div>
+                <h3>Legal Assistance</h3>
+                <p>Free legal advice and advocacy for victims of cyberbullying and online harassment.</p>
+                <ul>
+                    <li>Understanding your rights</li>
+                    <li>Filing complaints</li>
+                    <li>Protection orders</li>
+                    <li>Court support</li>
+                </ul>
+            </div>
+            
+            <!-- Service 3: School Support -->
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>School-Based Support</h3>
+                <p>Resources specifically for students experiencing cyberbullying at or related to school.</p>
+                <ul>
+                    <li>School counselors</li>
+                    <li>Anti-bullying coordinators</li>
+                    <li>Academic accommodations</li>
+                    <li>Peer support groups</li>
+                </ul>
+            </div>
+            
+            <!-- Service 4: Peer Support -->
+            <div class="card">
+                <div class="card-icon">👥</div>
+                <h3>Peer Support Groups</h3>
+                <p>Connect with others who have experienced cyberbullying in safe, moderated environments.</p>
+                <ul>
+                    <li>Online support groups</li>
+                    <li>In-person meetings</li>
+                    <li>Moderated forums</li>
+                    <li>Shared experiences and coping strategies</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Link to full resource list -->
+        <div class="info-banner" style="margin-top: 3rem;">
+            <h3>Need More Information?</h3>
+            <p>Visit our Resources page for a complete list of support organizations, helplines, and additional materials.</p>
+            <p style="margin-top: 1rem;">
+                <a href="resources.html" style="color: white; text-decoration: underline; font-weight: 600;">View All Resources →</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+         ========================================
+    -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About This Site</h3>
+                <p>Stay Safe Online is dedicated to raising awareness about cyberbullying and promoting online safety in accordance with the Online Safety Act.</p>
+                <p style="margin-top: 1.5rem; font-size: 0.95rem;">
+                    <strong>Project by:</strong> Sandaru A. B. N<br>
+                    <strong>Student ID:</strong> 10677567<br>
+                    <strong>Date:</strong> October 2025
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learn.html">Learn About Cyberbullying</a></li>
+                    <li><a href="help.html">Get Help</a></li>
+                    <li><a href="safety.html">Stay Safe Online</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Emergency Contacts</h3>
+                <ul>
+                    <li>📞 Crisis Helpline: 1-800-273-8255</li>
+                    <li>💬 Cyber Tip Line: 1-800-843-5678</li>
+                    <li>👮 Emergency: 911</li>
+                    <li>📧 Email: support@staysafeonline.org</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Important Info</h3>
+                <p>All resources are free and confidential. You can access support 24/7.</p>
+                <p style="margin-top: 1rem;">Remember: Cyberbullying is never your fault. You deserve support and respect.</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Stay Safe Online. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+                This website is an educational awareness initiative about cyberbullying and online safety.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+<!--
+    ========================================
+    PAGE SUMMARY
+    ========================================
+    
+    This critical page provides:
+    1. Emergency contact information (3 primary hotlines)
+    2. Anonymous reporting form (8 fields + submit)
+    3. Explanation of reporting process (4 steps)
+    4. Immediate action steps (6 tips)
+    5. Support services overview (4 types)
+    6. Links to additional resources
+    
+    Form Design:
+    - No JavaScript required (standard HTML form)
+    - Required fields marked with *
+    - Optional anonymity
+    - Clear labels and placeholders
+    - Privacy reassurance throughout
+    
+    User Experience:
+    - Immediate access to crisis numbers at top
+    - Clear, calming design
+    - Multiple ways to get help
+    - Step-by-step guidance
+    - Emphasis on confidentiality and safety
+    
+    Accessibility:
+    - Clear form labels
+    - Required field indicators
+    - Help text for each input
+    - Large, easy-to-read contact numbers
+    - Multiple contact methods (phone, email, text, online)
+-->
